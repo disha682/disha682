@@ -49,15 +49,14 @@
 
 # 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=disha682&show_icons=true&theme=tokyonight&hide_border=true" height="170px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=disha682&layout=compact&theme=tokyonight&hide_border=true" height="170px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=disha682thebloyalgem&show_icons=true&theme=tokyonight" height="200"/>
 </p>
 
 ---
 
 # 🔥 GitHub Streak
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=disha682&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=disha682thebloyalgem&theme=tokyonight" height="200"/>
 </p>
 
 ---
@@ -67,7 +66,7 @@
   <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-0078FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:yourmail@example.com">
+  <a href="mailto:disharathod149@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>

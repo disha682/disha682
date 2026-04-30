@@ -1,78 +1,86 @@
-<h1 align="center">✨ Hi, I'm <strong>Disha Rathod</strong> ✨</h1>
-<h3 align="center">💻 IT Student | Intern | Developer in Progress 🚀</h3>
-
----
-
-## 🌈 About Me  
-🌟 Curious mind exploring the world of technology  
-💼 Currently uploading my daily internship tasks  
-🌱 Learning Web Development, Automation & Digital Twin Technology  
-🎯 Passionate about building smart digital solutions  
-⚡ Turning ideas into real-world projects  
-
----
-
-# 🛠️ Tech Stack & Tools (with Icons)
-
-## 🚀 Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c" width="50"/>
-  <img src="https://skillicons.dev/icons?i=cpp" width="50"/>
-  <img src="https://skillicons.dev/icons?i=python" width="50"/>
-  <img src="https://skillicons.dev/icons?i=javascript" width="50"/>
-</p>
-
-## 🧩 Frameworks & Libraries
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react" width="50"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" width="50"/>
-  <img src="https://skillicons.dev/icons?i=express" width="50"/>
-  <img src="https://skillicons.dev/icons?i=tailwind" width="50"/>
-</p>
-
-## 🔧 Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" width="50"/>
-  <img src="https://skillicons.dev/icons?i=github" width="50"/>
-  <img src="https://skillicons.dev/icons?i=vscode" width="50"/>
-</p>
-
----
-
-# ⭐ Featured Work  
-- 🌍 **Digital Twin Ecosystem for Climate Adaptation**  
-- 🧠 **Campus Automation System**  
-- 📘 **Daily Internship Tasks Repo**  
-- 🚀 More in my Repositories!
-
----
-
-# 📊 GitHub Stats
+<!-- 🔥 HERO BANNER -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=disha682thebloyalgem&show_icons=true&theme=tokyonight" height="200"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff758c,100:ff7eb3&height=220&section=header&text=Disha%20Rathod&fontSize=45&fontAlignY=35&animation=fadeIn"/>
+</p>
+
+<!-- 👋 INTRO -->
+<h1 align="center">Hi 👋, I'm Disha</h1>
+<h3 align="center">🚀 Full Stack Developer | Creative Coder | Tech Learner</h3>
+
+<!-- ⚡ TYPING ANIMATION -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&size=24&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Node+%7C+MongoDB;Frontend+Developer;Always+Learning+New+Things"/>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+<!-- 🧑‍💻 ABOUT -->
+## 💫 About Me
+- 💻 Passionate about **Web Development**
+- 🌱 Currently learning **React & Backend**
+- 🎯 Goal: Become a **Software Engineer**
+- ⚡ Love creating modern UI designs
+
+---
+
+<!-- 🛠️ TECH STACK -->
+## 🛠️ Tech Stack
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=disha682thebloyalgem&theme=tokyonight" height="200"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb,java,python,git,github,vscode"/>
 </p>
 
 ---
 
-# 🌐 Connect With Me  
+<!-- 📊 STATS -->
+## 📊 GitHub Stats
+
 <p align="center">
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0078FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=disha682&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=disha682&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+<!-- 📈 LANGUAGES -->
+## 📈 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=disha682&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+<!-- 🏆 TROPHIES -->
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=disha682&theme=radical&no-frame=true&row=1&column=6"/>
+</p>
+
+---
+
+<!-- 🌐 CONNECT -->
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR-LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-ff758c?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="mailto:disharathod149@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 </p>
 
 ---
 
-<p align="center"><i>“Every line of code brings me closer to the future I’m building.”</i></p>
+<!-- 👀 PROFILE VIEWS -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=disha682&label=Profile%20Views&color=ff758c&style=flat"/>
+</p>
 
-<p align="center">⭐ Thanks for visiting my profile! ⭐</p>
+---
+
+<!-- 💖 FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff758c,100:ff7eb3&height=120&section=footer"/>
+</p>
